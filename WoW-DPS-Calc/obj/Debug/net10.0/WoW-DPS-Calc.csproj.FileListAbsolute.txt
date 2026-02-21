@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\WoW-DPS-Calc\WoW-DPS-Calc\bin\Debug\net10.0\WoW-DPS-Calc.exe
+C:\Users\User\source\repos\WoW-DPS-Calc\WoW-DPS-Calc\bin\Debug\net10.0\WoW-DPS-Calc.deps.json
+C:\Users\User\source\repos\WoW-DPS-Calc\WoW-DPS-Calc\bin\Debug\net10.0\WoW-DPS-Calc.runtimeconfig.json
+C:\Users\User\source\repos\WoW-DPS-Calc\WoW-DPS-Calc\bin\Debug\net10.0\WoW-DPS-Calc.dll
+C:\Users\User\source\repos\WoW-DPS-Calc\WoW-DPS-Calc\bin\Debug\net10.0\WoW-DPS-Calc.pdb
+C:\Users\User\source\repos\WoW-DPS-Calc\WoW-DPS-Calc\obj\Debug\net10.0\WoW-DPS-Calc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\WoW-DPS-Calc\WoW-DPS-Calc\obj\Debug\net10.0\WoW-DPS-Calc.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\WoW-DPS-Calc\WoW-DPS-Calc\obj\Debug\net10.0\WoW-DPS-Calc.AssemblyInfo.cs
+C:\Users\User\source\repos\WoW-DPS-Calc\WoW-DPS-Calc\obj\Debug\net10.0\WoW-DPS-Calc.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\WoW-DPS-Calc\WoW-DPS-Calc\obj\Debug\net10.0\WoW-DPS-Calc.sourcelink.json
+C:\Users\User\source\repos\WoW-DPS-Calc\WoW-DPS-Calc\obj\Debug\net10.0\WoW-DPS-Calc.dll
+C:\Users\User\source\repos\WoW-DPS-Calc\WoW-DPS-Calc\obj\Debug\net10.0\refint\WoW-DPS-Calc.dll
+C:\Users\User\source\repos\WoW-DPS-Calc\WoW-DPS-Calc\obj\Debug\net10.0\WoW-DPS-Calc.pdb
+C:\Users\User\source\repos\WoW-DPS-Calc\WoW-DPS-Calc\obj\Debug\net10.0\WoW-DPS-Calc.genruntimeconfig.cache
+C:\Users\User\source\repos\WoW-DPS-Calc\WoW-DPS-Calc\obj\Debug\net10.0\ref\WoW-DPS-Calc.dll
